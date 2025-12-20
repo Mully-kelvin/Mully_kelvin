@@ -1,7 +1,7 @@
 ## Hi there👋, I'm Muli
 
 📖 Computer Science student at Kabarak University<br>
-🧑🏾‍💻 I build custom front-end interfaces with mordern, theme based design<br>
+🧑🏾‍💻 Full-stack developer focused on modern UI/UX and mobile applications<br>
 
 
 # 💻 Tech Stack:
