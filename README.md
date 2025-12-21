@@ -1,7 +1,7 @@
 ## Hi there👋, I'm Muli
 
 📖 Computer Science student at Kabarak University<br>
-🧑🏾‍💻 Full-stack MERN developer building mobile and web applications.<br>
+🧑🏾‍💻 Mobile App Dev using MERN stack and Front-End Web Developer.<br>
 
 
 # 💻 Tech Stack:
